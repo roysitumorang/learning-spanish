@@ -1,0 +1,274 @@
+#separator:Comma
+#html:false
+#columns:Spanish,English,Note,Tags
+#tags column:4
+Hola,Hello,Any time,lesson-02-greetings
+Buenos días,Good morning,Until noon,lesson-02-greetings
+Buenas tardes,Good afternoon,Noon until dark,lesson-02-greetings
+Buenas noches,Good evening / good night,Hello and goodbye,lesson-02-greetings
+¿Cómo estás?,How are you?,Informal,lesson-02-greetings
+¿Cómo está?,How are you?,Formal,lesson-02-greetings
+¿Qué tal?,How's it going?,Informal,lesson-02-greetings
+"Bien, gracias. ¿Y tú?","Fine, thanks. And you?",Formal: ¿Y usted?,lesson-02-greetings
+Adiós,Goodbye,,lesson-02-greetings
+Hasta luego,See you later,,lesson-02-greetings
+Hasta mañana,See you tomorrow,,lesson-02-greetings
+Nos vemos,See you,Casual,lesson-02-greetings
+Que te vaya bien,Take care / hope it goes well,Very common in Mexico,lesson-02-greetings
+¿Cómo te llamas?,What's your name?,Formal: ¿Cómo se llama?,lesson-02-greetings
+Me llamo Ana,My name is Ana,,lesson-02-greetings
+Mucho gusto,Nice to meet you,,lesson-02-greetings
+Igualmente,Likewise,,lesson-02-greetings
+¿De dónde eres?,Where are you from?,,lesson-02-greetings
+Soy de Indonesia,I'm from Indonesia,,lesson-02-greetings
+Vivo en California,I live in California,,lesson-02-greetings
+Soy programador,I'm a programmer,A woman says programadora,lesson-02-greetings
+Por favor,Please,,lesson-02-greetings
+Gracias,Thank you,Stronger: muchas gracias,lesson-02-greetings
+De nada,You're welcome,,lesson-02-greetings
+Disculpe,Excuse me,"To get attention, formal",lesson-02-greetings
+Perdón,Sorry,You bumped into someone,lesson-02-greetings
+Lo siento,I'm sorry,For something serious,lesson-02-greetings
+Con permiso,Excuse me,To pass by or leave,lesson-02-greetings
+¿Mande?,Pardon?,"Polite Mexican ""what?""",lesson-02-greetings
+Provecho,Enjoy your meal,Said even to strangers eating,lesson-02-greetings
+No entiendo,I don't understand,,lesson-02-greetings
+Hablo poquito español,I speak a little Spanish,,lesson-02-greetings
+"Más despacio, por favor","More slowly, please",,lesson-02-greetings
+¿Puede repetir?,Can you repeat that?,,lesson-02-greetings
+"¿Cómo se dice ""..."" en español?","How do you say ""..."" in Spanish?",,lesson-02-greetings
+¿Qué significa?,What does it mean?,,lesson-02-greetings
+No sé,I don't know,,lesson-02-greetings
+¿Dónde está el baño?,Where is the bathroom?,,lesson-02-greetings
+¿Cuánto cuesta?,How much is it?,,lesson-02-greetings
+Necesito ayuda,I need help,,lesson-02-greetings
+¡Auxilio!,Help!,Emergency,lesson-02-greetings
+grande,big,,lesson-03-nouns-adjectives
+chico,small,Mexico; elsewhere pequeño,lesson-03-nouns-adjectives
+bueno,good,buen before a masculine noun,lesson-03-nouns-adjectives
+malo,bad,mal before a masculine noun,lesson-03-nouns-adjectives
+nuevo,new,,lesson-03-nouns-adjectives
+viejo,old,For people say mayor: kinder,lesson-03-nouns-adjectives
+bonito,"pretty, nice",,lesson-03-nouns-adjectives
+feo,ugly,,lesson-03-nouns-adjectives
+caro,expensive,,lesson-03-nouns-adjectives
+barato,cheap,,lesson-03-nouns-adjectives
+caliente,hot (to touch),Weather is hace calor,lesson-03-nouns-adjectives
+frío,cold,,lesson-03-nouns-adjectives
+"mi, mis",my,,lesson-03-nouns-adjectives
+"tu, tus",your,Informal,lesson-03-nouns-adjectives
+"su, sus","his, her, their, your",Your = formal or plural,lesson-03-nouns-adjectives
+"nuestro, nuestra",our,Also matches gender,lesson-03-nouns-adjectives
+la mamá,mom,In Mexico avoid tu madre: it can sound like an insult,lesson-03-nouns-adjectives
+el papá,dad,,lesson-03-nouns-adjectives
+los papás,parents,,lesson-03-nouns-adjectives
+"el hermano, la hermana","brother, sister",,lesson-03-nouns-adjectives
+"el hijo, la hija","son, daughter",,lesson-03-nouns-adjectives
+"el abuelo, la abuela","grandfather, grandmother",,lesson-03-nouns-adjectives
+"el tío, la tía","uncle, aunt",,lesson-03-nouns-adjectives
+"el primo, la prima",cousin,,lesson-03-nouns-adjectives
+"el esposo, la esposa","husband, wife",,lesson-03-nouns-adjectives
+"el novio, la novia","boyfriend, girlfriend",,lesson-03-nouns-adjectives
+yo,I,,lesson-04-present-tense
+tú,you,Informal,lesson-04-present-tense
+usted,you,Formal; uses the él/ella verb form,lesson-04-present-tense
+"él, ella","he, she",,lesson-04-present-tense
+"nosotros, nosotras",we,,lesson-04-present-tense
+ustedes,you all,Uses the ellos form,lesson-04-present-tense
+"ellos, ellas",they,,lesson-04-present-tense
+Hay dos tacos,There are two tacos,Hay = there is and there are,lesson-04-present-tense
+Tengo hambre,I'm hungry,"Literally ""I have hunger""",lesson-04-present-tense
+Tengo sed,I'm thirsty,,lesson-04-present-tense
+Tengo sueño,I'm sleepy,,lesson-04-present-tense
+Tengo 30 años,I'm 30 years old,,lesson-04-present-tense
+Tengo que trabajar,I have to work,tener que + verb,lesson-04-present-tense
+Voy a comer,I'm going to eat,ir a + verb: the easy future,lesson-04-present-tense
+Estoy trabajando,I'm working,estar + -ando / -iendo,lesson-04-present-tense
+Quiero aprender,I want to learn,,lesson-04-present-tense
+Acabo de llegar,I just arrived,acabar de + verb,lesson-04-present-tense
+¿Qué?,What?,,lesson-05-questions-numbers-time
+¿Quién?,Who?,Plural: ¿quiénes?,lesson-05-questions-numbers-time
+¿Dónde?,Where?,¿Adónde? = where to,lesson-05-questions-numbers-time
+¿Cuándo?,When?,,lesson-05-questions-numbers-time
+¿Por qué?,Why?,The answer uses porque,lesson-05-questions-numbers-time
+¿Cómo?,How?,,lesson-05-questions-numbers-time
+¿Cuál?,Which?,,lesson-05-questions-numbers-time
+¿Cuánto?,How much?,¿Cuántos? = how many,lesson-05-questions-numbers-time
+"lunes, martes, miércoles","Monday, Tuesday, Wednesday",No capital letters,lesson-05-questions-numbers-time
+"jueves, viernes","Thursday, Friday",,lesson-05-questions-numbers-time
+"sábado, domingo","Saturday, Sunday",,lesson-05-questions-numbers-time
+el lunes,on Monday,,lesson-05-questions-numbers-time
+los lunes,on Mondays,Every week,lesson-05-questions-numbers-time
+hoy,today,,lesson-05-questions-numbers-time
+ayer,yesterday,,lesson-05-questions-numbers-time
+mañana,tomorrow; morning,mañana en la mañana = tomorrow morning,lesson-05-questions-numbers-time
+ahora,now,See ahorita in lesson 10,lesson-05-questions-numbers-time
+siempre,always,,lesson-05-questions-numbers-time
+nunca,never,,lesson-05-questions-numbers-time
+todavía,"still, yet",,lesson-05-questions-numbers-time
+ya,"already, now",,lesson-05-questions-numbers-time
+¿Qué le doy?,What can I get you?,The taquero asks this,lesson-06-everyday-situations
+"Me da tres de asada, por favor","Three carne asada, please",Me da... is the natural way to order,lesson-06-everyday-situations
+¿Con todo?,With everything?,Onion and cilantro,lesson-06-everyday-situations
+Con todo,With everything,,lesson-06-everyday-situations
+Sin cebolla,Without onion,,lesson-06-everyday-situations
+¿Pica mucho?,Is it very spicy?,,lesson-06-everyday-situations
+Para llevar,To go,,lesson-06-everyday-situations
+Para comer aquí,For here,,lesson-06-everyday-situations
+"La cuenta, por favor","The check, please",,lesson-06-everyday-situations
+Está bien rico,It's really delicious,,lesson-06-everyday-situations
+¿Cuánto es?,How much is it (total)?,,lesson-06-everyday-situations
+¿Tiene en otra talla?,Do you have another size?,,lesson-06-everyday-situations
+Nomás estoy viendo,Just looking,Mexican; elsewhere solo,lesson-06-everyday-situations
+Está muy caro,It's too expensive,,lesson-06-everyday-situations
+¿Es lo menos?,Is that your best price?,Markets only,lesson-06-everyday-situations
+Me lo llevo,I'll take it,,lesson-06-everyday-situations
+¿Aceptan tarjeta?,Do you take cards?,,lesson-06-everyday-situations
+efectivo,cash,,lesson-06-everyday-situations
+¿Cómo llego a...?,How do I get to...?,,lesson-06-everyday-situations
+Derecho,Straight ahead,Derecha = right. One letter!,lesson-06-everyday-situations
+A la derecha,To the right,,lesson-06-everyday-situations
+A la izquierda,To the left,,lesson-06-everyday-situations
+La esquina,The corner,,lesson-06-everyday-situations
+La cuadra,The block,,lesson-06-everyday-situations
+Aquí a la vuelta,Just around the corner,,lesson-06-everyday-situations
+¿Está lejos?,Is it far?,,lesson-06-everyday-situations
+la parada,the bus stop,,lesson-06-everyday-situations
+¿En qué trabajas?,What do you do?,,lesson-06-everyday-situations
+Trabajo en tecnología,I work in tech,,lesson-06-everyday-situations
+la junta,the meeting,Mexico; elsewhere reunión,lesson-06-everyday-situations
+"el jefe, la jefa",the boss,,lesson-06-everyday-situations
+el sueldo,the salary,,lesson-06-everyday-situations
+Ahorita no puedo,I can't right now,,lesson-06-everyday-situations
+¿Me echas la mano?,Can you give me a hand?,Friendly,lesson-06-everyday-situations
+Ya terminé,I'm done,,lesson-06-everyday-situations
+Me duele la cabeza,My head hurts,,lesson-06-everyday-situations
+Me siento mal,I feel sick,,lesson-06-everyday-situations
+Soy alérgico a...,I'm allergic to...,A woman says alérgica,lesson-06-everyday-situations
+Necesito un doctor,I need a doctor,,lesson-06-everyday-situations
+Llame al 911,Call 911,,lesson-06-everyday-situations
+Ven acá,Come here,,lesson-08-pronouns-commands-future
+Pásame la salsa,Pass me the salsa,,lesson-08-pronouns-commands-future
+Dime,Tell me,,lesson-08-pronouns-commands-future
+Espérame,Wait for me,,lesson-08-pronouns-commands-future
+No te preocupes,Don't worry,,lesson-08-pronouns-commands-future
+Pásele,Come in,Mexican; heard at every market stall,lesson-08-pronouns-commands-future
+Siéntese,Sit down,Formal,lesson-08-pronouns-commands-future
+Vámonos,Let's go,,lesson-08-pronouns-commands-future
+Que descanses,Rest well,,lesson-09-subjunctive
+Que te mejores,Get well soon,,lesson-09-subjunctive
+Que Dios te bendiga,God bless you,Common among older people,lesson-09-subjunctive
+Lo que quieras,Whatever you want,,lesson-09-subjunctive
+O sea,"I mean, in other words",Constant filler word,lesson-09-subjunctive
+el carro,car,Spain: coche,lesson-10-mexican-spanish
+la computadora,computer,Spain: ordenador,lesson-10-mexican-spanish
+el celular,cell phone,Spain: móvil,lesson-10-mexican-spanish
+el camión,bus,Elsewhere it means truck,lesson-10-mexican-spanish
+la alberca,swimming pool,Elsewhere: piscina,lesson-10-mexican-spanish
+el popote,drinking straw,,lesson-10-mexican-spanish
+el elote,corn on the cob,From Nahuatl,lesson-10-mexican-spanish
+el guajolote,turkey,From Nahuatl,lesson-10-mexican-spanish
+el aguacate,avocado,From Nahuatl,lesson-10-mexican-spanish
+"el cuate, la cuata",buddy; twin,From Nahuatl,lesson-10-mexican-spanish
+"el chavo, la chava","guy, girl",,lesson-10-mexican-spanish
+el escuincle,"little kid, brat",From Nahuatl; mildly annoyed,lesson-10-mexican-spanish
+platicar,to chat,,lesson-10-mexican-spanish
+enojarse,to get angry,Spain: enfadarse,lesson-10-mexican-spanish
+manejar,to drive,Spain: conducir,lesson-10-mexican-spanish
+la chamba,"job, work",Informal,lesson-10-mexican-spanish
+¡Órale!,Wow! / OK! / Come on!,🟢 Tone decides the meaning,lesson-10-mexican-spanish
+¡Ándale!,Come on! / That's it!,🟢,lesson-10-mexican-spanish
+¡Híjole!,"Oh boy, yikes",🟢,lesson-10-mexican-spanish
+¡Aguas!,Watch out!,🟢,lesson-10-mexican-spanish
+¡No manches!,No way!,🟢 Clean version of no mames,lesson-10-mexican-spanish
+¡Guácala!,Gross!,🟢,lesson-10-mexican-spanish
+Sale,"OK, deal",🟢,lesson-10-mexican-spanish
+Ni modo,"Oh well, nothing to be done",🟢 A whole philosophy,lesson-10-mexican-spanish
+Con razón,No wonder,🟢,lesson-10-mexican-spanish
+Échale ganas,Give it your best,🟢,lesson-10-mexican-spanish
+¿Qué onda?,What's up?,🟡,lesson-10-mexican-spanish
+"güey, wey",dude,🟡 Said constantly between friends; rude to strangers or elders,lesson-10-mexican-spanish
+chido,cool,🟡,lesson-10-mexican-spanish
+"padre, padrísimo","cool, awesome",🟢,lesson-10-mexican-spanish
+la neta,"the truth, honestly",🟡,lesson-10-mexican-spanish
+fresa,"preppy, snobby",🟡,lesson-10-mexican-spanish
+la lana,money,🟡,lesson-10-mexican-spanish
+la chela,beer,🟡,lesson-10-mexican-spanish
+crudo,hungover,🟡,lesson-10-mexican-spanish
+la peda,drinking session,🔴,lesson-10-mexican-spanish
+chismoso,gossipy,🟡,lesson-10-mexican-spanish
+¡Qué oso!,How embarrassing!,🟡,lesson-10-mexican-spanish
+gacho,"mean, lousy",🟡,lesson-10-mexican-spanish
+el compa,buddy,🟡 From compadre,lesson-10-mexican-spanish
+"la morra, el morro","girl, boy",🟡 Northern Mexico,lesson-10-mexican-spanish
+no mames,no f-ing way,🔴 Say no manches,lesson-10-mexican-spanish
+pinche,"damn, f-ing",🔴 Before a noun,lesson-10-mexican-spanish
+pendejo,dumbass,🔴,lesson-10-mexican-spanish
+cabrón,bastard; badass,"🔴 Insult or praise, depending on tone",lesson-10-mexican-spanish
+chingón,f-ing awesome,🔴,lesson-10-mexican-spanish
+un chingo,a hell of a lot,🔴 Clean version: un montón,lesson-10-mexican-spanish
+¿Qué pedo?,What the hell? / What's up?,🔴,lesson-10-mexican-spanish
+a huevo,hell yeah,🔴,lesson-10-mexican-spanish
+me vale madre,I don't give a damn,🔴 Clean version: me da igual,lesson-10-mexican-spanish
+puto,homophobic slur,🔴 Never say it,lesson-10-mexican-spanish
+naco,"tacky, low-class",🔴 Classist insult,lesson-10-mexican-spanish
+la troca,pickup truck,🟢 Standard: camioneta,lesson-11-california-slang
+el lonche,lunch,"🟢 Standard: almuerzo, comida",lesson-11-california-slang
+la lonchera,food truck; lunchbox,🟢,lesson-11-california-slang
+parquear,to park,🟢 Standard: estacionar,lesson-11-california-slang
+el parking,parking lot,🟢 Standard: estacionamiento,lesson-11-california-slang
+la marqueta,"market, grocery store","🟢 Standard: mercado, supermercado",lesson-11-california-slang
+los biles,bills to pay,"🟢 Standard: cuentas, recibos",lesson-11-california-slang
+la yarda,yard,"🟢 Standard: patio, jardín",lesson-11-california-slang
+el raite,a ride,🟢 ¿Me das un raite? Mexico City: aventón,lesson-11-california-slang
+el raitero,person paid to give rides,🟢 Common among farmworkers,lesson-11-california-slang
+los chores,shorts,🟢,lesson-11-california-slang
+el tíquete,"ticket, traffic fine","🟢 Standard: boleto, multa",lesson-11-california-slang
+el yonque,junkyard,🟢 Also northern Mexico,lesson-11-california-slang
+la traila,"trailer, mobile home",🟢,lesson-11-california-slang
+puchar,to push,🟡 Standard: empujar,lesson-11-california-slang
+wachar,"to watch, look","🟡 Standard: mirar, ver",lesson-11-california-slang
+textear,to text,🟢 Standard: mandar un mensaje,lesson-11-california-slang
+la cora,quarter (25¢),🟢 ¿Tienes una cora?,lesson-11-california-slang
+el fil,farm field,🟢 Central Valley; standard: campo,lesson-11-california-slang
+la pisca,"the harvest, picking crops","🟢 Older Mexican word (pizca), heard in farm towns",lesson-11-california-slang
+la migra,immigration agents,🟡,lesson-11-california-slang
+llamar para atrás,to call back,🟢 Standard: devolver la llamada,lesson-11-california-slang
+simón,"yeah, yep",🟡 Playful sí,lesson-11-california-slang
+nel,nope,🟡,lesson-11-california-slang
+chale,"no way, damn",🟡 Disagreement or disappointment,lesson-11-california-slang
+órale pues,alright then,🟢,lesson-11-california-slang
+el vato,"guy, dude",🟡,lesson-11-california-slang
+ese,"man, dude",🟡 Form of address; sounds like an imitation from outsiders,lesson-11-california-slang
+"el carnal, la carnala","brother, sister; close friend",🟡,lesson-11-california-slang
+la ruca,"girlfriend, woman",🟡 Can sound disrespectful,lesson-11-california-slang
+la jaina,girlfriend,"🟡 Said to come from English ""honey""",lesson-11-california-slang
+la ranfla,"car, especially a lowrider",🟡,lesson-11-california-slang
+el cantón,"house, home",🟡,lesson-11-california-slang
+el jale,"job, work",🟡 Voy al jale,lesson-11-california-slang
+la feria,"money, change","🟡 In standard Spanish, a fair",lesson-11-california-slang
+firme,"great, solid",🟡,lesson-11-california-slang
+¡Trucha!,Watch out!,"🟡 Literally ""trout""",lesson-11-california-slang
+¿Quihubo? / Q-vo,What's up?,🟡 From ¿qué hubo?,lesson-11-california-slang
+Ay te wacho,See you later,"🟡 From ""watch""",lesson-11-california-slang
+al rato,later,🟢,lesson-11-california-slang
+no hay pedo,no problem,🔴 Clean version: no hay problema,lesson-11-california-slang
+rifar,"to rule, be the best",🟡 Ese grupo rifa; also appears in gang graffiti,lesson-11-california-slang
+los calcos,shoes,🟡 Old-school,lesson-11-california-slang
+la placa,police; graffiti tag,🟡,lesson-11-california-slang
+"la chota, la jura",the cops,🟡,lesson-11-california-slang
+el veterano,respected older person from the barrio,🟡 Often implies a gang past,lesson-11-california-slang
+"con safos, c/s","""don't mess with this""",🟡 Written beside murals and tags,lesson-11-california-slang
+ey,"yes, uh-huh","🟢 Western Mexico (Jalisco, Michoacán)",lesson-11-california-slang
+arre,"OK, let's do it",🟡 Sinaloa; spread by corridos,lesson-11-california-slang
+los plebes,"the guys, the kids",🟡 Sinaloa,lesson-11-california-slang
+pistear,to drink alcohol,🟡 Northern,lesson-11-california-slang
+fierro,"let's go, let's do it",🟡 Corrido culture,lesson-11-california-slang
+nombre,"no way, oh no","🟢 From no, hombre; also spelled nombe",lesson-11-california-slang
+"mijo, mija","son, daughter, sweetie",🟢 From mi hijo; said by elders to younger people,lesson-11-california-slang
+foo,dude,"🟡 From ""fool""; What's up, foo?",lesson-11-california-slang
+la raza,"our people, the community",🟢 Used by the community about itself,lesson-11-california-slang
+los chones,underwear,🟡,lesson-11-california-slang
+la chancla,flip-flop,🟢 Also mom's legendary weapon,lesson-11-california-slang
+el chisme,gossip,🟢 Spill the chisme,lesson-11-california-slang
+East Los,East Los Angeles,🟢,lesson-11-california-slang
